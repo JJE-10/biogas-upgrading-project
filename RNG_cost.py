@@ -85,7 +85,8 @@ def cal_crf(t,wacc): # Calculates CRF for membrane technology
     crf = wacc/(1-(1+wacc)**-t)
     return crf
 
-def cal_unit_capex(rng_cost,rng_flow1): # Calculates unit capital cost in $/(mmBtu/yr)
+def cal_unit_capex(rng_cost,rng_flow1): 
+    # Calculates unit capital cost in $/(mmBtu/yr)
     uncc = rng_cost/rng_flow1
     return uncc
 
